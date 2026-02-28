@@ -11,7 +11,7 @@ and the Flutter guide for
 [developing packages and plugins](https://flutter.dev/to/develop-packages). 
 -->
 
-Result type for Dart. Inspired from the Rust programming language.
+Result type for Dart. Inspired by the Rust programming language.
 
 Result is a type that represents either success (`Ok`) or failure (`Err`).
 
